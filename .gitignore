@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.venv/
+data/
+*.jsonl
+*.csv
+.ipynb_checkpoints/
