@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsp"
+version = "0.1.0"
+description = "Attack-adaptive defensive structure profiler (SkillCorner x PySport Analytics Cup 2.0)"
+requires-python = ">=3.10"
+dependencies = ["pandas", "numpy", "scipy", "matplotlib", "mplsoccer", "requests", "statsmodels"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

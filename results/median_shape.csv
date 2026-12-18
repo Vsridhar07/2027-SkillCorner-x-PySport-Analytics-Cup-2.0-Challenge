@@ -1,0 +1,7 @@
+attack_type,outcome,line_height_entry,block_height_entry,width_entry,depth_entry,nearest_def_entry
+fast counter,reached box,36.8,49.7,33.0,36.6,4.9
+fast counter,stopped,35.8,47.8,35.8,34.9,4.4
+slow build-up,reached box,27.6,36.7,33.6,28.4,5.4
+slow build-up,stopped,30.0,40.2,35.4,28.6,4.4
+wing-driven,reached box,20.8,29.7,32.7,27.3,5.5
+wing-driven,stopped,24.9,34.0,34.4,28.4,4.4
